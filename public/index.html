@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Taste of India — Order Online</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">&#x1F41F;</span>
+      <div>
+        <h1>Taste of India</h1>
+        <p class="tagline">Authentic Indian Cuisine, Made Fresh</p>
+      </div>
+    </div>
+    <button id="cart-toggle" class="cart-toggle">
+      Cart <span id="cart-count">0</span>
+    </button>
+  </header>
+
+  <nav id="category-nav" class="category-nav"></nav>
+
+  <main id="menu-container" class="menu-container">
+    <p class="loading">Loading menu&hellip;</p>
+  </main>
+
+  <aside id="cart-panel" class="cart-panel">
+    <div class="cart-panel-header">
+      <h2>Your Order</h2>
+      <button id="cart-close" class="icon-btn" aria-label="Close cart">&times;</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-total-row">
+      <span>Total</span>
+      <span id="cart-total">$0.00</span>
+    </div>
+    <button id="checkout-btn" class="primary-btn" disabled>Checkout</button>
+  </aside>
+  <div id="cart-backdrop" class="backdrop"></div>
+
+  <div id="checkout-modal" class="modal">
+    <div class="modal-content">
+      <button id="checkout-close" class="icon-btn modal-close" aria-label="Close">&times;</button>
+      <h2>Complete Your Order</h2>
+      <form id="checkout-form">
+        <label>
+          Name
+          <input type="text" name="customerName" required maxlength="60" />
+        </label>
+        <label>
+          Phone
+          <input type="tel" name="phone" required maxlength="20" />
+        </label>
+        <label>
+          Order Type
+          <select name="orderType" id="order-type">
+            <option value="dine-in">Dine-in</option>
+            <option value="takeaway">Takeaway</option>
+            <option value="delivery">Delivery</option>
+          </select>
+        </label>
+        <label id="table-field">
+          Table Number
+          <input type="text" name="tableNumber" maxlength="10" />
+        </label>
+        <label id="address-field" class="hidden">
+          Delivery Address
+          <textarea name="address" maxlength="200" rows="2"></textarea>
+        </label>
+        <label>
+          Special Instructions (optional)
+          <textarea name="notes" maxlength="200" rows="2" placeholder="e.g. less spicy, no onions"></textarea>
+        </label>
+        <div class="modal-summary">
+          <div class="cart-total-row">
+            <span>Total</span>
+            <span id="modal-total">$0.00</span>
+          </div>
+        </div>
+        <button type="submit" class="primary-btn">Place Order</button>
+        <p id="checkout-error" class="error-msg"></p>
+      </form>
+    </div>
+  </div>
+
+  <div id="confirmation-modal" class="modal">
+    <div class="modal-content confirmation">
+      <h2>Order Sent to the Kitchen! &#x1F373;</h2>
+      <p>Order number</p>
+      <p class="order-id" id="confirm-order-id"></p>
+      <p id="confirm-details"></p>
+      <button id="confirm-close" class="primary-btn">Order More</button>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "taste-of-india",
+  "version": "1.0.0",
+  "description": "Full-stack ordering website for an Indian restaurant with a live kitchen display",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5",
+    "nanoid": "^3.3.7"
+  }
+}

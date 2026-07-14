@@ -1,0 +1,56 @@
+[
+  {
+    "category": "Soups",
+    "items": [
+      { "id": "soup-1", "name": "Tomato Shorba", "description": "Spiced tomato soup finished with cream and cumin", "price": 5.50, "veg": true, "spice": 1 },
+      { "id": "soup-2", "name": "Sweet Corn Soup", "description": "Classic Indo-Chinese style corn and vegetable soup", "price": 5.00, "veg": true, "spice": 0 },
+      { "id": "soup-3", "name": "Mulligatawny Soup", "description": "Lentil soup with warming spices and a touch of rice", "price": 5.75, "veg": true, "spice": 1 },
+      { "id": "soup-4", "name": "Chicken Rasam", "description": "South Indian tamarind pepper broth with shredded chicken", "price": 6.25, "veg": false, "spice": 2 }
+    ]
+  },
+  {
+    "category": "Appetizers",
+    "items": [
+      { "id": "app-1", "name": "Samosa (2 pc)", "description": "Crispy pastry filled with spiced potatoes and peas", "price": 6.00, "veg": true, "spice": 1 },
+      { "id": "app-2", "name": "Paneer Tikka", "description": "Chargrilled cottage cheese marinated in yogurt and spices", "price": 9.50, "veg": true, "spice": 2 },
+      { "id": "app-3", "name": "Chicken 65", "description": "Deep-fried spicy chicken bites, South Indian style", "price": 10.50, "veg": false, "spice": 3 },
+      { "id": "app-4", "name": "Vegetable Pakora", "description": "Assorted vegetable fritters in chickpea batter", "price": 7.00, "veg": true, "spice": 1 },
+      { "id": "app-5", "name": "Seekh Kebab", "description": "Minced lamb skewers grilled in the tandoor", "price": 11.00, "veg": false, "spice": 2 },
+      { "id": "app-6", "name": "Aloo Tikki Chaat", "description": "Potato patties topped with chutneys and yogurt", "price": 7.50, "veg": true, "spice": 1 }
+    ]
+  },
+  {
+    "category": "Main Course",
+    "items": [
+      { "id": "main-1", "name": "Butter Chicken", "description": "Tandoori chicken simmered in creamy tomato gravy", "price": 16.00, "veg": false, "spice": 1 },
+      { "id": "main-2", "name": "Chicken Tikka Masala", "description": "Grilled chicken in a spiced onion-tomato masala", "price": 16.00, "veg": false, "spice": 2 },
+      { "id": "main-3", "name": "Paneer Butter Masala", "description": "Cottage cheese cubes in a rich buttery tomato sauce", "price": 14.50, "veg": true, "spice": 1 },
+      { "id": "main-4", "name": "Dal Makhani", "description": "Slow-cooked black lentils with butter and cream", "price": 12.50, "veg": true, "spice": 1 },
+      { "id": "main-5", "name": "Palak Paneer", "description": "Cottage cheese in a smooth spiced spinach gravy", "price": 13.50, "veg": true, "spice": 1 },
+      { "id": "main-6", "name": "Rogan Josh", "description": "Slow braised lamb curry with Kashmiri spices", "price": 17.50, "veg": false, "spice": 3 },
+      { "id": "main-7", "name": "Chicken Biryani", "description": "Fragrant basmati rice layered with spiced chicken", "price": 15.50, "veg": false, "spice": 2 },
+      { "id": "main-8", "name": "Vegetable Biryani", "description": "Basmati rice layered with mixed vegetables and saffron", "price": 13.00, "veg": true, "spice": 2 },
+      { "id": "main-9", "name": "Chole Bhature", "description": "Spiced chickpea curry served with fried bread", "price": 12.00, "veg": true, "spice": 2 },
+      { "id": "main-10", "name": "Garlic Naan", "description": "Tandoor-baked flatbread with garlic and butter", "price": 3.50, "veg": true, "spice": 0 }
+    ]
+  },
+  {
+    "category": "Desserts",
+    "items": [
+      { "id": "des-1", "name": "Gulab Jamun (2 pc)", "description": "Warm milk dumplings soaked in rose-cardamom syrup", "price": 5.50, "veg": true, "spice": 0 },
+      { "id": "des-2", "name": "Rasmalai", "description": "Soft paneer discs in chilled saffron-cardamom milk", "price": 6.00, "veg": true, "spice": 0 },
+      { "id": "des-3", "name": "Kheer", "description": "Creamy rice pudding with cardamom, nuts and raisins", "price": 5.00, "veg": true, "spice": 0 },
+      { "id": "des-4", "name": "Kulfi", "description": "Traditional Indian ice cream with pistachio", "price": 5.50, "veg": true, "spice": 0 }
+    ]
+  },
+  {
+    "category": "Drinks",
+    "items": [
+      { "id": "drink-1", "name": "Mango Lassi", "description": "Yogurt smoothie blended with sweet mango pulp", "price": 4.50, "veg": true, "spice": 0 },
+      { "id": "drink-2", "name": "Sweet Lassi", "description": "Classic sweetened yogurt drink", "price": 4.00, "veg": true, "spice": 0 },
+      { "id": "drink-3", "name": "Masala Chai", "description": "Spiced black tea brewed with milk", "price": 3.00, "veg": true, "spice": 0 },
+      { "id": "drink-4", "name": "Nimbu Pani", "description": "Fresh lime water with a hint of mint and spice", "price": 3.50, "veg": true, "spice": 0 },
+      { "id": "drink-5", "name": "Soft Drink", "description": "Coke, Diet Coke, Sprite or Soda", "price": 2.50, "veg": true, "spice": 0 }
+    ]
+  }
+]

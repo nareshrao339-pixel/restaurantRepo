@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kitchen Display — Taste of India</title>
+<link rel="stylesheet" href="kitchen.css" />
+</head>
+<body>
+  <header class="kitchen-header">
+    <h1>&#x1F373; Kitchen Display</h1>
+    <div id="conn-status" class="conn-status">Connecting&hellip;</div>
+  </header>
+
+  <div class="board" id="board">
+    <section class="column" data-status="received">
+      <h2>New <span class="col-count" id="count-received">0</span></h2>
+      <div class="cards" id="col-received"></div>
+    </section>
+    <section class="column" data-status="preparing">
+      <h2>Preparing <span class="col-count" id="count-preparing">0</span></h2>
+      <div class="cards" id="col-preparing"></div>
+    </section>
+    <section class="column" data-status="ready">
+      <h2>Ready <span class="col-count" id="count-ready">0</span></h2>
+      <div class="cards" id="col-ready"></div>
+    </section>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="kitchen.js"></script>
+</body>
+</html>
